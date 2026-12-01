@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Divine Ogadinma">
+  <style>
+    .t { font: 700 46px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 9px; fill: #e9efea; }
+    .g { fill: #3ddc97; }
+    .p { font: 400 15px ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; fill: #9db0a3; }
+    .c { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect width="900" height="150" rx="14" fill="#0e1712"/>
+  <rect x="0.5" y="0.5" width="899" height="149" rx="13.5" fill="none" stroke="#24372b"/>
+  <circle cx="26" cy="24" r="6" fill="#f0997f"/><circle cx="46" cy="24" r="6" fill="#e5c07b"/><circle cx="66" cy="24" r="6" fill="#3ddc97"/>
+  <text x="40" y="92" class="t">DIVINE <tspan class="g">OGADINMA</tspan></text>
+  <text x="40" y="128" class="p">divine@audoryn:~$ building AI staff for real businesses<tspan class="g c"> ▌</tspan></text>
+</svg>
