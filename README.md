@@ -43,4 +43,4 @@ Domains      AI agents · SaaS · Payments (Paystack, Paddle) · Security · Aut
 |---|---|
 | Product | [audoryn.com](https://audoryn.com) |
 | GitHub | [github.com/DIVINEJMG](https://github.com/DIVINEJMG) |
-| Email | [support@audoryn.com](mailto:support@audoryn.com) |
+| Email | [divine@audoryn.com](mailto:divine@audoryn.com) |
